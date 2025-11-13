@@ -99,7 +99,6 @@ async def analyze_voice(file: UploadFile = File(...)):
             print(f"Erro ao calcular shimmer: {e}")
             shimmer_local = 0.0
 
-        # O resto do seu código está correto
         harmonicity = snd.to_harmonicity_ac()
         hnr = float(np.mean(harmonicity.values)) if harmonicity is not None else 0.0
 
